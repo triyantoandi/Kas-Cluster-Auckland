@@ -1,0 +1,6 @@
+{
+  "name": "KAS Cluster Auckland",
+  "description": "Sistem Informasi & Manajemen Kas RT Cluster Auckland, Jl. Metland Transyogi, Cileungsi Kidul, Kec. Cileungsi, Kabupaten Bogor, Jawa Barat 16820.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
